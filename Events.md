@@ -1,0 +1,1 @@
+Introduction: Eco has created a series of actions that will trigger an event, we can create a listener to listen for these events and react in a programmatic way.
