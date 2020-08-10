@@ -5,5 +5,8 @@
       <li>Sub-page</li>
       <li>Sub-page two</li>
     </ul>
-</li>
+
+   </li>
+   <li>[Events](https://github.com/TazMatic/Eco_9.0_tutorial/wiki/Events)
+   </li>
 </ul>
