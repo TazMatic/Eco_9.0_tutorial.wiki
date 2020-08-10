@@ -7,6 +7,6 @@
     </ul>
 
    </li>
-   <li>[Events](https://github.com/TazMatic/Eco_9.0_tutorial/wiki/Events)
+   <li><a href="https://github.com/TazMatic/Eco_9.0_tutorial/wiki/Events" target="_top">Events</a>
    </li>
 </ul>
